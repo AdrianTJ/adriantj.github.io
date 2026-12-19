@@ -60,6 +60,9 @@ on:
       - "!INSTALL.md"
       - "!README.md"
   workflow_dispatch:
+  # Rebuild daily so new posts from the external RSS feeds (Plicara research and essays) appear without a push.
+  schedule:
+    - cron: "17 11 * * *"
 
 permissions:
   contents: write
@@ -67,7 +70,7 @@ permissions:
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # pinned: ubuntu-latest (26.04) has no prebuilt Ruby for the pinned version
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
