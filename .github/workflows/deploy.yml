@@ -60,6 +60,9 @@ on:
       - "!INSTALL.md"
       - "!README.md"
   workflow_dispatch:
+  # Rebuild daily so new posts from the external RSS feeds (Plicara research and essays) appear without a push.
+  schedule:
+    - cron: "17 11 * * *"
 
 permissions:
   contents: write

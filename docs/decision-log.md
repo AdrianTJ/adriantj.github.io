@@ -55,3 +55,11 @@
 - **Context:** With the latest Plicara writing on the homepage, Adrian asked to remove the "selected work" section that DEC-003 had placed before the biography.
 - **Decision:** Remove the section and its styles. The homepage now runs from the contact links to "about me" and "latest writing". Projects remain one click away in the navigation. Keep the `featured`, `featured_title`, and `featured_summary` front matter on the project pages, so the section can be restored.
 - **Consequences:** The homepage is shorter and leads with the biography. Tests now check that the biography is present and that the section is absent.
+
+## DEC-008: Rebuild the site daily to pick up Plicara writing
+
+- **Date:** 2026-12-19
+- **Status:** decided
+- **Context:** DEC-006 imports Plicara pieces at build time, but the deploy workflow ran only on pushes, so pieces published on plicara.ai after the last push (2026-10-14) never appeared.
+- **Decision:** Add a daily schedule (11:17 UTC) to the deploy workflow, alongside the existing push and manual triggers.
+- **Consequences:** New Plicara pieces appear within a day without a commit. GitHub disables scheduled workflows after 60 days without repository activity; re-enable it from the Actions tab if that happens, or run the workflow manually.
