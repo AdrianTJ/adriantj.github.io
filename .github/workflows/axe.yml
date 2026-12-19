@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   check:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # pinned: ubuntu-latest (26.04) has no prebuilt Ruby for the pinned version
     steps:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1

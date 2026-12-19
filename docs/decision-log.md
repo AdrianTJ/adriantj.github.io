@@ -61,5 +61,5 @@
 - **Date:** 2026-12-19
 - **Status:** decided
 - **Context:** DEC-006 imports Plicara pieces at build time, but the deploy workflow ran only on pushes, so pieces published on plicara.ai after the last push (2026-10-14) never appeared.
-- **Decision:** Add a daily schedule (11:17 UTC) to the deploy workflow, alongside the existing push and manual triggers.
-- **Consequences:** New Plicara pieces appear within a day without a commit. GitHub disables scheduled workflows after 60 days without repository activity; re-enable it from the Actions tab if that happens, or run the workflow manually.
+- **Decision:** Add a daily schedule (11:17 UTC) to the deploy workflow, alongside the existing push and manual triggers. Pin the deploy, axe, and site link-check workflows to `ubuntu-24.04`, because `ubuntu-latest` moved to 26.04, which has no prebuilt Ruby 3.3.5 and failed the build.
+- **Consequences:** New Plicara pieces appear within a day without a commit. GitHub disables scheduled workflows after 60 days without repository activity; re-enable it from the Actions tab if that happens, or run the workflow manually. Move off the pinned runner by upgrading Ruby before GitHub retires 24.04.
