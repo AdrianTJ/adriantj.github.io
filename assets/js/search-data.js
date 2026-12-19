@@ -37,7 +37,29 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/books/";
           },
-        },{id: "post-what-i-learned-rebuilding-pi-audit-loop",
+        },{id: "post-the-bitter-lesson-is-still-upon-us",
+        
+          title: 'the bitter lesson is still upon us <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "in the last few weeks, the two foremost frontier labs in the US published their loss curves, a model edited another model&#39;s weights, and a Bash tool in a loop beat the harnesses built around frontier models. I don&#39;t think we know where the bottom is, and I think we are building as if we do.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://plicara.ai/essays/bitter-lesson-still-upon-us/", "_blank");
+          
+        },
+      },{id: "post-pi-profiles",
+        
+          title: 'Pi profiles <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "Pi lets you build your own agent, but gives you nowhere to put it. Part 1 is a small launcher that keeps a separate Pi setup for each kind of work, with shared session history. Part 2 is why I think the people who get deepest into Pi end up needing several agents, and a hypothesis about where the work is heading.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://plicara.ai/essays/pi-profiles/", "_blank");
+          
+        },
+      },{id: "post-what-i-learned-rebuilding-pi-audit-loop",
         
           title: 'What I learned rebuilding Pi Audit Loop <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
@@ -57,28 +79,6 @@ ninja.data = [{
         handler: () => {
           
             window.open("https://plicara.ai/research/benchmarks-are-living-things/", "_blank");
-          
-        },
-      },{id: "post-jev-three-use-cases-a-ton-of-learnings",
-        
-          title: 'jev: three use cases, a ton of learnings <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-        
-        description: "We spent a week pointing Jev at a Doom deathmatch, 370 enterprise documents, five text adventures and a laptop reimplementation.",
-        section: "Posts",
-        handler: () => {
-          
-            window.open("https://plicara.ai/research/model-that-only-chooses/", "_blank");
-          
-        },
-      },{id: "post-a-model-that-answers-in-probabilities",
-        
-          title: 'A model that answers in probabilities <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-        
-        description: "TypeSafe&#39;s Jev returns typed, calibrated judgments instead of generating text. We ran its separately audited v2 runtime on AdventureBench: incredibly accurate, fast, and revealing on terse commands.",
-        section: "Posts",
-        handler: () => {
-          
-            window.open("https://plicara.ai/research/jev-decisions/", "_blank");
           
         },
       },{id: "post-the-harness-is-the-signal",
