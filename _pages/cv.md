@@ -37,7 +37,7 @@ September 2022–August 2023 · Mexico City
 
 **MSc in Data Science · ITAM**
 
-Thesis submitted; defense pending. My research develops Bayesian Adaptive Spline Surfaces as a surrogate for Bayesian optimization.
+Thesis submitted; defense expected Q1 2027. My research develops Bayesian Adaptive Spline Surfaces as a surrogate for Bayesian optimization.
 
 **BSc in Applied Mathematics · ITAM**
 

@@ -28,7 +28,7 @@ I am building [Plicara Labs](https://plicara.ai/), my independent AI research la
 
 At [S&P Global](https://www.spglobal.com/), I am a Lead II Data Scientist working on document extraction and internal benchmarking for model evaluation. Previously, I worked on experimentation and customer segmentation at Zillow and held data-science leadership roles at Coca-Cola FEMSA. [More about my experience](/cv/).
 
-I studied applied mathematics at [ITAM](https://www.itam.mx/), and completed my MSc in Data Science coursework there in 2022. I have submitted my thesis and am awaiting the defense.
+I studied applied mathematics at [ITAM](https://www.itam.mx/), and completed my MSc in Data Science coursework there in 2022. I have submitted my thesis, with the defense expected in Q1 2027.
 
 Underneath the agent work is years of statistical practice: **Bayesian optimization** (my MSc thesis develops [Bayesian Adaptive Spline Surfaces](https://github.com/AdrianTJ/BayesianOptim_BASS) as a surrogate model and an alternative to Gaussian processes), **agentic systems and benchmarks for them**, **causal inference**, and large-scale experimentation and A/B testing. The through-line in both halves is the same: I care about systems whose conclusions can be trusted, with honest uncertainty, tiered evidence, and results that survive contact with production.
 
