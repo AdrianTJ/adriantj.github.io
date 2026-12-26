@@ -9,12 +9,12 @@ permissions:
 
 jobs:
   check:
-    runs-on: ubuntu-24.04 # pinned: ubuntu-latest (26.04) has no prebuilt Ruby for the pinned version
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          ruby-version: "3.4" # short version: exact patches disappear from newer runner images
           bundler-cache: true
       - uses: actions/setup-node@v4
         with:
