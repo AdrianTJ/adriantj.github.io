@@ -71,3 +71,11 @@
 - **Context:** DEC-008 pinned three workflows to `ubuntu-24.04` because they requested exact Ruby patch releases (3.3.5 and 3.2.2) that newer runner images do not provide.
 - **Decision:** Request the short version `3.4` in the deploy, axe, and site link-check workflows, and return them to `ubuntu-latest`. This replaces the runner pin from DEC-008; the daily schedule stays.
 - **Consequences:** All three workflows use the same Ruby series and receive its patch releases automatically. Move to a newer series before Ruby 3.4 reaches end of life, expected around March 2028.
+
+## DEC-010: Lead the biography with professional experience
+
+- **Date:** 2026-12-27
+- **Status:** decided
+- **Context:** The "about me" section opened with Plicara Labs, which the homepage header and "latest writing" already feature, leaving the current role at S&P Global second.
+- **Decision:** Open the biography with the S&P Global role and earlier experience, then introduce Plicara Labs as independent work. Use the same order on the GitHub profile.
+- **Consequences:** The homepage matches the order of the experience page and site description. The header, tagline, and Plicara links are unchanged.

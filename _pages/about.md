@@ -24,9 +24,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am building [Plicara Labs](https://plicara.ai/), my independent AI research lab: reproducible studies, benchmarks, and tools for understanding and improving AI systems. Its projects include [labloop](https://github.com/plicara/labloop), an agent-driven experiment loop, and [regexbench](https://github.com/plicara/regexbench), an evaluator for LLM-generated regular expressions.
+I am a Lead II Data Scientist at [S&P Global](https://www.spglobal.com/), working on document extraction and internal benchmarking for model evaluation. Previously, I worked on experimentation and customer segmentation at Zillow and held data-science leadership roles at Coca-Cola FEMSA. [More about my experience](/cv/).
 
-At [S&P Global](https://www.spglobal.com/), I am a Lead II Data Scientist working on document extraction and internal benchmarking for model evaluation. Previously, I worked on experimentation and customer segmentation at Zillow and held data-science leadership roles at Coca-Cola FEMSA. [More about my experience](/cv/).
+Independently, I am building [Plicara Labs](https://plicara.ai/), an AI research lab focused on reproducible studies, benchmarks, and tools for understanding and improving AI systems. Its projects include [labloop](https://github.com/plicara/labloop), an agent-driven experiment loop, and [regexbench](https://github.com/plicara/regexbench), an evaluator for LLM-generated regular expressions.
 
 I studied applied mathematics at [ITAM](https://www.itam.mx/), and completed my MSc in Data Science coursework there in 2022. I have submitted my thesis, with the defense expected in Q1 2027.
 
